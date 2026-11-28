@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Two colourful dice, tilted. -->
+    <group android:rotation="-12" android:pivotX="44" android:pivotY="58">
+        <path android:fillColor="#FFE53935" android:pathData="M30,44h28a6,6 0,0 1,6 6v28a6,6 0,0 1,-6 6h-28a6,6 0,0 1,-6 -6v-28a6,6 0,0 1,6 -6z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M34,52a3.2,3.2 0,1 1,0 6.4a3.2,3.2 0,1 1,0 -6.4zM44,61a3.2,3.2 0,1 1,0 6.4a3.2,3.2 0,1 1,0 -6.4zM54,70a3.2,3.2 0,1 1,0 6.4a3.2,3.2 0,1 1,0 -6.4z" />
+    </group>
+    <group android:rotation="14" android:pivotX="66" android:pivotY="46">
+        <path android:fillColor="#FF1E88E5" android:pathData="M52,30h28a6,6 0,0 1,6 6v28a6,6 0,0 1,-6 6h-28a6,6 0,0 1,-6 -6v-28a6,6 0,0 1,6 -6z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M58,36a3.2,3.2 0,1 1,0 6.4a3.2,3.2 0,1 1,0 -6.4zM74,36a3.2,3.2 0,1 1,0 6.4a3.2,3.2 0,1 1,0 -6.4zM66,46.8a3.2,3.2 0,1 1,0 6.4a3.2,3.2 0,1 1,0 -6.4zM58,57.6a3.2,3.2 0,1 1,0 6.4a3.2,3.2 0,1 1,0 -6.4zM74,57.6a3.2,3.2 0,1 1,0 6.4a3.2,3.2 0,1 1,0 -6.4z" />
+    </group>
+</vector>

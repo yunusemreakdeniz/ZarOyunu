@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Renkli Zar</string>
+    <string name="tagline">Tek başına at ya da arkadaşlarınla yarış.</string>
+    <string name="mode_free">Serbest Zar</string>
+    <string name="mode_free_body">1–6 renkli zar; dokun ya da salla</string>
+    <string name="mode_race">Bire Dikkat</string>
+    <string name="mode_race_body">1–6 oyuncu ya da bilgisayara karşı</string>
+    <string name="back">Geri</string>
+    <string name="roll">Zar at</string>
+    <string name="total">Toplam: %1$d</string>
+    <string name="hold_hint">Bir zara dokun, o zar sabit kalsın</string>
+    <string name="dice_count">Zar sayısı</string>
+    <string name="less">Azalt</string>
+    <string name="more">Artır</string>
+    <string name="rules">Sırayla zar at, puanlar birikir. Zarlardan biri 1 gelirse o turun puanı yanar. İki zarla ikisi de 1 gelirse kayıtlı puanın da sıfırlanır. Puanı korumak için Kaydet. Hedefe ilk ulaşan kazanır.</string>
+    <string name="players">Oyuncular</string>
+    <string name="player_n">Oyuncu %d</string>
+    <string name="computer">Bilgisayar</string>
+    <string name="vs_computer">Bilgisayara karşı</string>
+    <string name="vs_computer_on">Bilgisayar da oynar</string>
+    <string name="vs_computer_off">Tek başına: hedefe kaç turda ulaşacaksın?</string>
+    <string name="target">Hedef puan</string>
+    <string name="dice_per_roll">Atışta zar</string>
+    <string name="one_die">1 zar</string>
+    <string name="two_dice">2 zar</string>
+    <string name="start">Başla</string>
+    <string name="turn_of">Sıra: %1$s</string>
+    <string name="turn_points">Bu tur: %1$d</string>
+    <string name="bust">1 geldi! Tur puanı yandı, sıra geçti.</string>
+    <string name="wiped">Çift 1! Kayıtlı puan sıfırlandı.</string>
+    <string name="turn_count">Tur: %1$d</string>
+    <string name="bank">Kaydet</string>
+    <string name="winner">%1$s kazandı!</string>
+    <string name="solo_turns">%1$d turda bitirdin. En iyi: %2$d tur</string>
+    <string name="play_again">Yeniden oyna</string>
+</resources>
